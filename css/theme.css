@@ -34,12 +34,12 @@
    เป็นการกลับค่าสีแบบฟิล์มเนกาทีฟของแบบเขียน
    ============================================================ */
 body.negative {
-  --paper:       #101410;
-  --surface:     #191E18;
+  --paper:       #0f0f0f;
+  --surface:     #0a0a0a;
   --ink:         #E6EAE2;
-  --ink-soft:    #98A192;
-  --rule:        #394137;
-  --accent:      #8495f8;
+  --ink-soft:    #eff3ed;
+  --rule:        #282928;
+  --accent:      #e90a0a;
   --chip-body:   #E6EAE2;
   --chip-text:   #101410;
   --grid-color:  rgba(230, 234, 226, 0.05);
